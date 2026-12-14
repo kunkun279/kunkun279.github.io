@@ -3,11 +3,11 @@
   <title>风月的博客</title>
   
   <subtitle>风月的博客</subtitle>
-  <link href="https://fengyue1.top/atom.xml" rel="self"/>
+  <link href="https://kunkun279.github.io/atom.xml" rel="self"/>
   
-  <link href="https://fengyue1.top/"/>
-  <updated>2023-10-12T13:55:54.272Z</updated>
-  <id>https://fengyue1.top/</id>
+  <link href="https://kunkun279.github.io/"/>
+  <updated>2023-08-07T07:15:17.180Z</updated>
+  <id>https://kunkun279.github.io/</id>
   
   <author>
     <name>风月</name>
@@ -18,103 +18,10 @@
   
   <entry>
     <title></title>
-    <link href="https://fengyue1.top/2023/10/15/sherf-generalizable-human-nerf-from-a-single-image/"/>
-    <id>https://fengyue1.top/2023/10/15/sherf-generalizable-human-nerf-from-a-single-image/</id>
-    <published>2023-10-15T06:05:14.287Z</published>
-    <updated>2023-10-12T13:55:54.272Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;SHERF: Generalizable Human NeRF from a Single Image&lt;/p&gt;
-&lt;p&gt;介绍&lt;/p&gt;
-&lt;p&gt;目标：旨在从 2D 观察中恢复高质量的 3D 人体，避免捕获真实 3D</summary>
-        
-      
-    
-    
-    
-    
-  </entry>
-  
-  <entry>
-    <title>pytorch学习笔记</title>
-    <link href="https://fengyue1.top/2023/10/10/pytorch-xue-xi-bi-ji/"/>
-    <id>https://fengyue1.top/2023/10/10/pytorch-xue-xi-bi-ji/</id>
-    <published>2023-10-10T13:41:03.000Z</published>
-    <updated>2023-10-11T01:44:47.202Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;pytorch学习笔记&lt;/p&gt;
-&lt;p&gt;一，数据加载&lt;/p&gt;
-&lt;p&gt;pytorch数据集加载包含以下两个部分：&lt;/p&gt;
-&lt;p&gt;Dataset：提供一种方式去获取数据及其label&lt;/p&gt;
-&lt;p&gt;Dataloader:为网络提供不同的数据形式&lt;/p&gt;
-&lt;p&gt;需要实现的功能：如何</summary>
-        
-      
-    
-    
-    
-    
-  </entry>
-  
-  <entry>
-    <title>张量</title>
-    <link href="https://fengyue1.top/2023/10/10/zhang-liang/"/>
-    <id>https://fengyue1.top/2023/10/10/zhang-liang/</id>
-    <published>2023-10-10T13:41:03.000Z</published>
-    <updated>2023-10-11T01:45:43.221Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;张量是一种特殊的数据结构，是MindSpore网络运算中的基本数据结构。&lt;/p&gt;
-&lt;p&gt;创建张量&lt;/p&gt;
-&lt;p&gt;张量的创建方式有多种，构造张量时，支持传入&lt;code&gt;Tensor&lt;/code&gt;、&lt;code&gt;float&lt;/code&gt;、&lt;code&gt;int&lt;/code&gt;、&lt;cod</summary>
-        
-      
-    
-    
-    
-    
-  </entry>
-  
-  <entry>
-    <title>Real-Time Radiance Fields for Single-Image Portrait View Synthesis</title>
-    <link href="https://fengyue1.top/2023/10/10/real-time-radiance-fields-for-single-image-portrait-view-synthesis/"/>
-    <id>https://fengyue1.top/2023/10/10/real-time-radiance-fields-for-single-image-portrait-view-synthesis/</id>
-    <published>2023-10-10T13:41:03.000Z</published>
-    <updated>2023-10-11T11:55:42.014Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;h4 id=&quot;Real-Time-Radiance-Fields-for-Single-Image-Portrait-View-Synthesis&quot;&gt;&lt;a</summary>
-        
-      
-    
-    
-    
-    
-  </entry>
-  
-  <entry>
-    <title>基于pytorch的猫鼠大战</title>
-    <link href="https://fengyue1.top/2023/10/10/ji-yu-pytorch-de-mao-shu-da-zhan/"/>
-    <id>https://fengyue1.top/2023/10/10/ji-yu-pytorch-de-mao-shu-da-zhan/</id>
-    <published>2023-10-10T13:41:03.000Z</published>
-    <updated>2023-10-11T01:45:03.700Z</updated>
+    <link href="https://kunkun279.github.io/2023/08/07/ji-yu-pytorch-de-mao-shu-da-zhan/"/>
+    <id>https://kunkun279.github.io/2023/08/07/ji-yu-pytorch-de-mao-shu-da-zhan/</id>
+    <published>2023-08-07T07:17:00.995Z</published>
+    <updated>2023-08-07T07:15:17.180Z</updated>
     
     
       
@@ -131,11 +38,11 @@
   </entry>
   
   <entry>
-    <title>复试</title>
-    <link href="https://fengyue1.top/2023/01/10/fu-shi/"/>
-    <id>https://fengyue1.top/2023/01/10/fu-shi/</id>
-    <published>2023-01-10T13:41:03.000Z</published>
-    <updated>2023-10-11T01:46:38.237Z</updated>
+    <title></title>
+    <link href="https://kunkun279.github.io/2023/03/17/fu-shi/"/>
+    <id>https://kunkun279.github.io/2023/03/17/fu-shi/</id>
+    <published>2023-03-17T07:47:18.122Z</published>
+    <updated>2023-03-16T09:01:09.521Z</updated>
     
     
       
@@ -152,9 +59,32 @@
   </entry>
   
   <entry>
+    <title>hexo Twikoo评论系统美化</title>
+    <link href="https://kunkun279.github.io/2022/10/26/2022-10-26-hexo-twikoo-ping-lun-xi-tong-mei-hua/"/>
+    <id>https://kunkun279.github.io/2022/10/26/2022-10-26-hexo-twikoo-ping-lun-xi-tong-mei-hua/</id>
+    <published>2022-10-26T05:54:03.000Z</published>
+    <updated>2023-02-16T08:29:58.717Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h1 id=&quot;Twikoo评论系统美化&quot;&gt;&lt;a href=&quot;#Twikoo评论系统美化&quot; class=&quot;headerlink&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="Hexo" scheme="https://kunkun279.github.io/categories/Hexo/"/>
+    
+    
+  </entry>
+  
+  <entry>
     <title>弗洛伊德算法</title>
-    <link href="https://fengyue1.top/2022/06/14/fu-luo-yi-de-suan-fa/"/>
-    <id>https://fengyue1.top/2022/06/14/fu-luo-yi-de-suan-fa/</id>
+    <link href="https://kunkun279.github.io/2022/06/14/fu-luo-yi-de-suan-fa/"/>
+    <id>https://kunkun279.github.io/2022/06/14/fu-luo-yi-de-suan-fa/</id>
     <published>2022-06-14T03:41:03.000Z</published>
     <updated>2023-02-16T08:30:31.752Z</updated>
     
@@ -163,21 +93,21 @@
       
         
         
-    <summary type="html">&lt;figure class=&quot;highlight c&quot;&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td class=&quot;code&quot;&gt;&lt;pre&gt;&lt;span class=&quot;line&quot;&gt;&lt;span class=&quot;keyword&quot;&gt;for&lt;/span&gt;(&lt;span</summary>
+    <summary type="html">&lt;figure class=&quot;highlight c&quot;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&quot;code&quot;&gt;&lt;pre&gt;&lt;span class=&quot;line&quot;&gt;&lt;span class=&quot;keyword&quot;&gt;for&lt;/span&gt;(&lt;span</summary>
         
       
     
     
     
-    <category term="数据结构" scheme="https://fengyue1.top/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/"/>
+    <category term="数据结构" scheme="https://kunkun279.github.io/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/"/>
     
     
   </entry>
   
   <entry>
     <title>排序算法总结</title>
-    <link href="https://fengyue1.top/2022/06/14/shu-ju-jie-gou-pai-xu-suan-fa-zong-jie/"/>
-    <id>https://fengyue1.top/2022/06/14/shu-ju-jie-gou-pai-xu-suan-fa-zong-jie/</id>
+    <link href="https://kunkun279.github.io/2022/06/14/shu-ju-jie-gou-pai-xu-suan-fa-zong-jie/"/>
+    <id>https://kunkun279.github.io/2022/06/14/shu-ju-jie-gou-pai-xu-suan-fa-zong-jie/</id>
     <published>2022-06-14T03:41:03.000Z</published>
     <updated>2023-02-16T08:31:59.923Z</updated>
     
@@ -192,15 +122,15 @@
     
     
     
-    <category term="数据结构" scheme="https://fengyue1.top/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/"/>
+    <category term="数据结构" scheme="https://kunkun279.github.io/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/"/>
     
     
   </entry>
   
   <entry>
     <title>广度优先搜索</title>
-    <link href="https://fengyue1.top/2022/06/10/guang-du-you-xian-sou-suo-suan-fa/"/>
-    <id>https://fengyue1.top/2022/06/10/guang-du-you-xian-sou-suo-suan-fa/</id>
+    <link href="https://kunkun279.github.io/2022/06/10/guang-du-you-xian-sou-suo-suan-fa/"/>
+    <id>https://kunkun279.github.io/2022/06/10/guang-du-you-xian-sou-suo-suan-fa/</id>
     <published>2022-06-10T13:37:43.000Z</published>
     <updated>2023-02-16T08:30:40.018Z</updated>
     
@@ -221,8 +151,8 @@
   
   <entry>
     <title>NAT转换</title>
-    <link href="https://fengyue1.top/2022/06/08/nat-di-zhi-zhuan-huan/"/>
-    <id>https://fengyue1.top/2022/06/08/nat-di-zhi-zhuan-huan/</id>
+    <link href="https://kunkun279.github.io/2022/06/08/nat-di-zhi-zhuan-huan/"/>
+    <id>https://kunkun279.github.io/2022/06/08/nat-di-zhi-zhuan-huan/</id>
     <published>2022-06-08T06:37:43.000Z</published>
     <updated>2023-02-16T08:30:23.462Z</updated>
     
@@ -242,8 +172,8 @@
   
   <entry>
     <title>杨辉三角形</title>
-    <link href="https://fengyue1.top/2022/06/08/acm-dao-li-yang-hui-san-jiao-xing/"/>
-    <id>https://fengyue1.top/2022/06/08/acm-dao-li-yang-hui-san-jiao-xing/</id>
+    <link href="https://kunkun279.github.io/2022/06/08/acm-dao-li-yang-hui-san-jiao-xing/"/>
+    <id>https://kunkun279.github.io/2022/06/08/acm-dao-li-yang-hui-san-jiao-xing/</id>
     <published>2022-06-08T03:41:03.000Z</published>
     <updated>2023-02-16T08:30:11.674Z</updated>
     
@@ -258,15 +188,15 @@
     
     
     
-    <category term="ACM" scheme="https://fengyue1.top/categories/ACM/"/>
+    <category term="ACM" scheme="https://kunkun279.github.io/categories/ACM/"/>
     
     
   </entry>
   
   <entry>
     <title>KMP</title>
-    <link href="https://fengyue1.top/2022/06/06/shu-ju-jie-gou-kmp-suan-fa-c-yu-yan-shi-xian/"/>
-    <id>https://fengyue1.top/2022/06/06/shu-ju-jie-gou-kmp-suan-fa-c-yu-yan-shi-xian/</id>
+    <link href="https://kunkun279.github.io/2022/06/06/shu-ju-jie-gou-kmp-suan-fa-c-yu-yan-shi-xian/"/>
+    <id>https://kunkun279.github.io/2022/06/06/shu-ju-jie-gou-kmp-suan-fa-c-yu-yan-shi-xian/</id>
     <published>2022-06-06T06:37:43.000Z</published>
     <updated>2023-02-16T08:30:48.134Z</updated>
     
@@ -276,23 +206,23 @@
         
         
     <summary type="html">&lt;p&gt;﻿最近学习数据结构串的匹配，王道书上只有伪代码实现，于是尝试写出可以运行的c语言代码。&lt;/p&gt;
-&lt;figure class=&quot;highlight c&quot;&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td class=&quot;code&quot;&gt;&lt;pre&gt;&lt;span</summary>
+&lt;figure class=&quot;highlight c&quot;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&quot;code&quot;&gt;&lt;pre&gt;&lt;span class=&quot;line&quot;&gt;&lt;span</summary>
         
       
     
     
     
-    <category term="数据结构" scheme="https://fengyue1.top/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/"/>
+    <category term="数据结构" scheme="https://kunkun279.github.io/categories/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/"/>
     
     
-    <category term="KMP" scheme="https://fengyue1.top/tags/KMP/"/>
+    <category term="KMP" scheme="https://kunkun279.github.io/tags/KMP/"/>
     
   </entry>
   
   <entry>
     <title>计算子串出现次数</title>
-    <link href="https://fengyue1.top/2022/06/06/wen-ti-a-string-ji-suan-zi-chuan-chu-xian-ci-shu/"/>
-    <id>https://fengyue1.top/2022/06/06/wen-ti-a-string-ji-suan-zi-chuan-chu-xian-ci-shu/</id>
+    <link href="https://kunkun279.github.io/2022/06/06/wen-ti-a-string-ji-suan-zi-chuan-chu-xian-ci-shu/"/>
+    <id>https://kunkun279.github.io/2022/06/06/wen-ti-a-string-ji-suan-zi-chuan-chu-xian-ci-shu/</id>
     <published>2022-06-06T03:41:03.000Z</published>
     <updated>2023-02-16T08:31:05.942Z</updated>
     
@@ -313,10 +243,10 @@
     
     
     
-    <category term="ACM" scheme="https://fengyue1.top/categories/ACM/"/>
+    <category term="ACM" scheme="https://kunkun279.github.io/categories/ACM/"/>
     
     
-    <category term="string" scheme="https://fengyue1.top/tags/string/"/>
+    <category term="string" scheme="https://kunkun279.github.io/tags/string/"/>
     
   </entry>
   
