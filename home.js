@@ -48,8 +48,8 @@ function paint(){
   g.fillStyle=ink;g.fillRect(355,424,190,26);g.fillStyle=white;g.font='bold 13px Arial';g.fillText('TRIMOUNTS    /    特里蒙',376,442)
 }
 
-if($('input')){
-  const search=$('input')
+if($('#notes input')){
+  const search=$('#notes input')
   function filter(){
     const tag=$('.tabs [aria-pressed=true]').textContent
     let n=0
@@ -64,7 +64,7 @@ if($('input')){
     $('.tabs [aria-pressed=true]').setAttribute('aria-pressed','false')
     b.setAttribute('aria-pressed','true');filter()
   })
-  document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==search){e.preventDefault();search.focus()}})
+  document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('#finder').open&&document.activeElement!==search){e.preventDefault();search.focus()}})
 }
 function extra(g,n,disc,halo,line){
   if(n===2){
